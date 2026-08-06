@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "destinoId": 1,
+    "destinoNombre": "La Bocana",
+    "nombre": "María Salgado",
+    "comentario": "Un lugar mágico para ver el atardecer. La brisa del Caribe es incomparable.",
+    "calificacion": 5,
+    "fecha": "2026-04-22"
+  },
+  {
+    "id": 2,
+    "destinoId": 3,
+    "destinoNombre": "Muelle de Bilwi",
+    "nombre": "Carlos Mendoza",
+    "comentario": "Histórico y precioso. Recorrer el muelle al atardecer es una experiencia única.",
+    "calificacion": 5,
+    "fecha": "2026-05-03"
+  },
+  {
+    "id": 3,
+    "destinoId": 5,
+    "destinoNombre": "Casa Museo Judith Kain",
+    "nombre": "Andrea Rivas",
+    "comentario": "Aprendí mucho sobre la historia miskita. Muy recomendado para conocer nuestras raíces.",
+    "calificacion": 5,
+    "fecha": "2026-05-10"
+  },
+  {
+    "id": 4,
+    "destinoId": 8,
+    "destinoNombre": "Cayos Miskitos",
+    "nombre": "Roberto Pérez",
+    "comentario": "Aguas turquesas, snorkel increíble. Un paraíso poco conocido del Caribe.",
+    "calificacion": 5,
+    "fecha": "2026-05-18"
+  },
+  {
+    "id": 5,
+    "destinoId": 4,
+    "destinoNombre": "Malecón de Bilwi",
+    "nombre": "Jessica Hodgson",
+    "comentario": "Perfecto para caminar por la tarde y comer comida típica. ¡Volveré!",
+    "calificacion": 4,
+    "fecha": "2026-06-01"
+  }
+]

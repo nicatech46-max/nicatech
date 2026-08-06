@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Rondón",
+    "imagen": "./images/restaurante-delicias-caribenas.jpg",
+    "descripcion": "Plato emblemático del Caribe: guiso de leche de coco, tubérculos, pescado fresco y mariscos. Su sabor reúne historia, mestizaje y la esencia del litoral.",
+    "ingredientes": ["Leche de coco", "Pescado", "Yuca", "Plátano verde", "Camarones", "Especias"],
+    "origen": "Cultura criolla y miskita"
+  },
+  {
+    "id": 2,
+    "nombre": "Pan de Coco",
+    "imagen": "./images/coffe-monger.jpg",
+    "descripcion": "Pan dulce y esponjoso elaborado con leche y ralladura de coco. Acompaña perfectamente al café y es ícono del desayuno caribeño.",
+    "ingredientes": ["Harina", "Leche de coco", "Coco rallado", "Azúcar", "Levadura"],
+    "origen": "Tradición costeña"
+  },
+  {
+    "id": 3,
+    "nombre": "Pescado Frito",
+    "imagen": "./images/restaurante-membreno.jpg",
+    "descripcion": "Pescado fresco del Caribe (pargo o róbalo) frito entero, acompañado de tostones de plátano, ensalada y refresco natural.",
+    "ingredientes": ["Pescado fresco", "Plátano verde", "Limón", "Sal", "Aceite"],
+    "origen": "Pesca artesanal del Caribe"
+  },
+  {
+    "id": 4,
+    "nombre": "Ceviche Caribeño",
+    "imagen": "./images/ohana.jpg",
+    "descripcion": "Mariscos frescos curtidos en limón, con cebolla morada, chile dulce, cilantro y un toque de leche de coco que lo hace único en su tipo.",
+    "ingredientes": ["Pescado o camarón", "Limón", "Cebolla morada", "Chile dulce", "Cilantro", "Leche de coco"],
+    "origen": "Fusión costeña"
+  },
+  {
+    "id": 5,
+    "nombre": "Mariscos al Caribe",
+    "imagen": "./images/tranquilo-louger.jpg",
+    "descripcion": "Combinación de camarones, langosta, calamares y caracol cocinados en una salsa especial de coco con especias caribeñas.",
+    "ingredientes": ["Langosta", "Camarones", "Caracol", "Leche de coco", "Achiote"],
+    "origen": "Cocina marinera de Bilwi"
+  },
+  {
+    "id": 6,
+    "nombre": "Sopa Marinera",
+    "imagen": "./images/restaurante-membreno1.jpg",
+    "descripcion": "Sopa abundante con variedad de mariscos, plátano verde, yuca, quequisque y un toque de leche de coco que la hace inolvidable.",
+    "ingredientes": ["Mariscos variados", "Plátano verde", "Yuca", "Quequisque", "Coco"],
+    "origen": "Receta tradicional"
+  }
+]

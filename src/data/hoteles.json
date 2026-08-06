@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hotel Liwa Mairin",
+    "categoria": "Hotel",
+    "ubicacion": "Barrio El Cocal, Bilwi",
+    "coordenadas": [14.0388, -83.3835],
+    "imagen": "./images/hotel-liwa-mairin.jpg",
+    "imagenAlt": "./images/hotel-liwamairin.jpg",
+    "descripcion": "Hotel céntrico con habitaciones cómodas, aire acondicionado, wifi gratuito y servicio personalizado. Su nombre 'Liwa Mairin' significa 'Sirena' en miskito.",
+    "servicios": ["Wifi", "Aire acondicionado", "Restaurante", "Parqueo", "TV cable"],
+    "precio": "USD 35 - 70",
+    "puntuacion": 4.6,
+    "telefono": "+505 8888-1001"
+  },
+  {
+    "id": 2,
+    "nombre": "Hotel Crisvi",
+    "categoria": "Hotel",
+    "ubicacion": "Centro de Bilwi",
+    "coordenadas": [14.0376, -83.3812],
+    "imagen": "./images/hotel-crisvi.jpg",
+    "imagenAlt": "./images/hotel-crisvi1.jpg",
+    "descripcion": "Hotel familiar de excelente ubicación, a pocos pasos del muelle y comercio local. Ofrece habitaciones limpias, desayuno incluido y atención cálida.",
+    "servicios": ["Wifi", "Desayuno incluido", "Aire acondicionado", "Cafetería"],
+    "precio": "USD 30 - 55",
+    "puntuacion": 4.5,
+    "telefono": "+505 8888-1002"
+  },
+  {
+    "id": 3,
+    "nombre": "Hotel Diwas",
+    "categoria": "Hotel",
+    "ubicacion": "Avenida Principal, Bilwi",
+    "coordenadas": [14.0410, -83.3845],
+    "imagen": "./images/hotel-diwas.jpg",
+    "imagenAlt": "./images/hotel-diwas1.jpg",
+    "descripcion": "Hotel moderno con habitaciones ejecutivas, sala de reuniones y ambiente tranquilo, ideal para viajeros de negocios y turistas.",
+    "servicios": ["Wifi", "Sala de reuniones", "Restaurante", "Parqueo seguro", "Lavandería"],
+    "precio": "USD 45 - 85",
+    "puntuacion": 4.7,
+    "telefono": "+505 8888-1003"
+  },
+  {
+    "id": 4,
+    "nombre": "Hotel y Restaurante Naty",
+    "categoria": "Hotel-Restaurante",
+    "ubicacion": "Bilwi, Costa Caribe Norte",
+    "coordenadas": [14.0420, -83.3850],
+    "imagen": "./images/hotel-y-restaurante-naty.jpg",
+    "descripcion": "Combinación de hospedaje cómodo con restaurante de comida típica caribeña. Excelente atención y precios accesibles.",
+    "servicios": ["Wifi", "Restaurante propio", "Aire acondicionado", "Comida típica"],
+    "precio": "USD 25 - 50",
+    "puntuacion": 4.4,
+    "telefono": "+505 8888-1004"
+  },
+  {
+    "id": 5,
+    "nombre": "Hotel y Supermercado Monter",
+    "categoria": "Hotel",
+    "ubicacion": "Bilwi, Puerto Cabezas",
+    "coordenadas": [14.0392, -83.3829],
+    "imagen": "./images/hotel-y-supermercado-monter.jpg",
+    "descripcion": "Ubicación estratégica junto al supermercado más grande de la zona. Habitaciones espaciosas, agua caliente y acceso fácil a productos esenciales.",
+    "servicios": ["Wifi", "Supermercado", "Agua caliente", "TV cable", "Parqueo"],
+    "precio": "USD 30 - 60",
+    "puntuacion": 4.3,
+    "telefono": "+505 8888-1005"
+  }
+]

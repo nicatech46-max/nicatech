@@ -1,0 +1,84 @@
+{
+  "historia": {
+    "titulo": "Historia de Bilwi",
+    "contenido": "Bilwi, también conocida como Puerto Cabezas, es la cabecera de la Región Autónoma de la Costa Caribe Norte (RACCN) de Nicaragua. Su nombre proviene del miskito 'bilwi', que significa 'hoja de serpiente'. Fundada como puerto bananero a inicios del siglo XX, hoy es centro político, cultural y comercial del Caribe Norte nicaragüense. Es hogar del pueblo miskito, principal etnia originaria, junto a comunidades mayangnas, creoles y mestizos, conformando una rica diversidad cultural única en Centroamérica."
+  },
+  "cultura": {
+    "titulo": "Cultura Miskita",
+    "contenido": "El pueblo miskito es uno de los grupos indígenas más importantes de la Costa Caribe nicaragüense. Su lengua, el miskito, sigue siendo viva y oficialmente reconocida. Su cosmovisión está ligada al mar, a los ríos y a la naturaleza. Mantienen tradiciones ancestrales como la pesca artesanal, la siembra rotativa, la medicina natural con plantas y los consejos de ancianos en cada comunidad."
+  },
+  "tradiciones": [
+    {
+      "id": 1,
+      "nombre": "King Pulanka",
+      "descripcion": "Representación teatral, musical y bailable que satiriza la llegada del rey extranjero. Es la fiesta tradicional más importante del pueblo miskito.",
+      "icono": "👑"
+    },
+    {
+      "id": 2,
+      "nombre": "Sihkru Tara",
+      "descripcion": "Ceremonia de gratitud y celebración de la cosecha, donde la comunidad comparte alimentos, danzas y agradecimientos a la naturaleza.",
+      "icono": "🌾"
+    },
+    {
+      "id": 3,
+      "nombre": "Ushpuka",
+      "descripcion": "Ritual del baño ceremonial en el río, símbolo de purificación y renovación espiritual de la comunidad miskita.",
+      "icono": "💦"
+    },
+    {
+      "id": 4,
+      "nombre": "Yumuh",
+      "descripcion": "Tradición de canto comunitario alrededor del fuego, donde se transmiten historias ancestrales de generación en generación.",
+      "icono": "🔥"
+    }
+  ],
+  "artesanias": [
+    {
+      "id": 1,
+      "nombre": "Tuno",
+      "descripcion": "Tejido elaborado con la corteza interna del árbol de tuno, utilizado para vestimentas tradicionales y arte decorativo.",
+      "icono": "🌳"
+    },
+    {
+      "id": 2,
+      "nombre": "Cestería Miskita",
+      "descripcion": "Cestas y canastos tejidos con fibras vegetales del bosque, herencia ancestral con diseños geométricos.",
+      "icono": "🧺"
+    },
+    {
+      "id": 3,
+      "nombre": "Collares de Semillas",
+      "descripcion": "Collares elaborados con semillas autóctonas como ojo de venado, lágrima de san pedro y semillas de coyol.",
+      "icono": "📿"
+    },
+    {
+      "id": 4,
+      "nombre": "Tallados en Madera",
+      "descripcion": "Figuras de animales del Caribe, cayucos miniatura y máscaras del King Pulanka talladas a mano.",
+      "icono": "🪵"
+    }
+  ],
+  "musica": [
+    {
+      "id": 1,
+      "nombre": "Music Box Miskito",
+      "descripcion": "Música tradicional con guitarra, mandolina, violín y maracas, interpretada en celebraciones comunitarias."
+    },
+    {
+      "id": 2,
+      "nombre": "Reggae Costeño",
+      "descripcion": "Fusión musical caribeña que incorpora el reggae con instrumentos locales y letras en miskito y creole."
+    },
+    {
+      "id": 3,
+      "nombre": "Canciones de Cuna en Miskito",
+      "descripcion": "Arrullos tradicionales transmitidos por las madres miskitas a sus hijos generación tras generación."
+    },
+    {
+      "id": 4,
+      "nombre": "Cantos del King Pulanka",
+      "descripcion": "Música ceremonial específica de la fiesta del King Pulanka, con tambores y voces colectivas."
+    }
+  ]
+}

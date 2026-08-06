@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nombre": "King Pulanka",
+    "categoria": "Cultura Miskita",
+    "fecha": "2026-02-15",
+    "hora": "10:00 AM",
+    "ubicacion": "Bilwi y comunidades miskitas",
+    "imagen": "./images/casa-museo-judith-kain.jpg",
+    "descripcion": "La fiesta tradicional más importante del pueblo miskito. Una representación teatral, musical y satírica de la llegada del rey extranjero a las comunidades, con danzas, vestimentas coloridas y la histórica figura del 'rey' que recorre los pueblos.",
+    "tags": ["tradición", "miskito", "danza", "teatro"]
+  },
+  {
+    "id": 2,
+    "nombre": "Festival Gastronómico del Caribe",
+    "categoria": "Gastronomía",
+    "fecha": "2026-07-20",
+    "hora": "11:00 AM - 10:00 PM",
+    "ubicacion": "Malecón de Bilwi",
+    "imagen": "./images/restaurante-delicias-caribenas.jpg",
+    "descripcion": "Festival anual donde los mejores cocineros caribeños preparan rondón, pan de coco, ceviches y mariscos. Música en vivo, concursos de cocina y degustaciones.",
+    "tags": ["gastronomía", "festival", "rondón", "música"]
+  },
+  {
+    "id": 3,
+    "nombre": "Día de la Autonomía Costeña",
+    "categoria": "Cívico",
+    "fecha": "2026-10-30",
+    "hora": "8:00 AM",
+    "ubicacion": "Parque Central de Bilwi",
+    "imagen": "./images/muelle-de-puerto-cabeza.jpg",
+    "descripcion": "Celebración del 39 aniversario de la Autonomía de la Costa Caribe. Desfile cívico, presentaciones culturales de los pueblos miskito, mayangna, ulwa, rama, garífuna, creole y mestizo.",
+    "tags": ["cívico", "autonomía", "multicultural"]
+  },
+  {
+    "id": 4,
+    "nombre": "Feria Artesanal Miskita",
+    "categoria": "Cultura",
+    "fecha": "2026-08-10",
+    "hora": "9:00 AM - 6:00 PM",
+    "ubicacion": "Casa Museo Judith Kain",
+    "imagen": "./images/casa-museo-judith-kain.jpg",
+    "descripcion": "Exposición y venta de artesanías miskitas: tuno, cestería, collares de semillas, instrumentos tradicionales y textiles. Demostraciones en vivo de artesanos.",
+    "tags": ["artesanía", "miskito", "feria"]
+  },
+  {
+    "id": 5,
+    "nombre": "Torneo de Pesca Deportiva",
+    "categoria": "Recreación",
+    "fecha": "2026-05-25",
+    "hora": "5:00 AM",
+    "ubicacion": "Cayos Miskitos",
+    "imagen": "./images/paraiso.jpg",
+    "descripcion": "Competencia anual de pesca deportiva en los hermosos Cayos Miskitos. Categorías de pez vela, dorado y atún. Premios, gastronomía y ambiente festivo.",
+    "tags": ["pesca", "deporte", "cayos"]
+  },
+  {
+    "id": 6,
+    "nombre": "Noche Cultural Caribeña",
+    "categoria": "Cultura",
+    "fecha": "2026-09-15",
+    "hora": "7:00 PM",
+    "ubicacion": "Malecón de Bilwi",
+    "imagen": "./images/malecon.jpg",
+    "descripcion": "Velada con música tradicional miskita, danzas afrocaribeñas, reggae y poesía costeña. Entrada libre y comida típica disponible.",
+    "tags": ["música", "danza", "cultura"]
+  },
+  {
+    "id": 7,
+    "nombre": "Carrera Bilwi 10K",
+    "categoria": "Deporte",
+    "fecha": "2026-11-08",
+    "hora": "6:00 AM",
+    "ubicacion": "Costanera de Bilwi",
+    "imagen": "./images/mirador-el-paraiso.jpg",
+    "descripcion": "Carrera atlética que recorre los lugares más emblemáticos de Bilwi. Categorías por edades, premios y recorrido panorámico junto al Caribe.",
+    "tags": ["deporte", "carrera", "salud"]
+  },
+  {
+    "id": 8,
+    "nombre": "Festival del Coco",
+    "categoria": "Gastronomía",
+    "fecha": "2026-04-12",
+    "hora": "10:00 AM",
+    "ubicacion": "Comunidad de Krukira",
+    "imagen": "./images/centro-recreativo-las-vegas.jpg",
+    "descripcion": "Festival dedicado al coco, fruto sagrado de la Costa Caribe. Concursos de pan de coco, refrescos, dulces y exhibiciones del proceso tradicional de extracción del aceite.",
+    "tags": ["coco", "gastronomía", "tradición"]
+  }
+]

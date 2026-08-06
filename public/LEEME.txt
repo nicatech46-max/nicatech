@@ -1,0 +1,8 @@
+BILWI TURISMO - VERSION PORTATIL
+
+1. Descomprime toda la carpeta.
+2. Haz doble clic en index.html.
+3. No muevas index.html fuera de esta carpeta.
+
+No necesita instalar Node.js ni ejecutar comandos.
+El mapa y las fuentes externas requieren conexion a Internet.
